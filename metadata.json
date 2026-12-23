@@ -1,0 +1,6 @@
+{
+  "name": "Ionospheric TEC BiLSTM Workbench",
+  "description": "Complete PyTorch BiLSTM project and interactive synthetic simulation workbench for predicting ionospheric Total Electron Content (TEC) under quiet and disturbed geomagnetic conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
